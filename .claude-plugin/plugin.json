@@ -1,0 +1,26 @@
+{
+  "name": "improved-ralph",
+  "version": "1.0.0",
+  "description": "Autonomous development loop - 'Me fail tests? That's unpossible!'",
+  "author": "Ralph Wiggum (Improved)",
+  "commands": [
+    {
+      "name": "ralph-loop",
+      "description": "Start Ralph Loop for iterative development",
+      "file": "commands/01-ralph-loop.md"
+    },
+    {
+      "name": "cancel-ralph",
+      "description": "Cancel an active Ralph Loop",
+      "file": "commands/02-cancel-ralph.md"
+    },
+    {
+      "name": "help",
+      "description": "Show Ralph Loop help and examples",
+      "file": "commands/03-help.md"
+    }
+  ],
+  "hooks": {
+    "stop": ["hooks/stop-hook.sh"]
+  }
+}
